@@ -10,7 +10,7 @@
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ -1886.0, -932.0, 1852.0, 890.0 ],
+		"rect" : [ 34.0, 95.0, 1444.0, 853.0 ],
 		"bglocked" : 0,
 		"openinpresentation" : 0,
 		"default_fontsize" : 12.0,
@@ -40,6 +40,370 @@
 		"assistshowspatchername" : 0,
 		"boxes" : [ 			{
 				"box" : 				{
+					"autosave" : 1,
+					"bgmode" : 0,
+					"border" : 0,
+					"clickthrough" : 0,
+					"id" : "obj-184",
+					"maxclass" : "newobj",
+					"numinlets" : 2,
+					"numoutlets" : 8,
+					"offset" : [ 0.0, 0.0 ],
+					"outlettype" : [ "signal", "signal", "", "list", "int", "", "", "" ],
+					"patching_rect" : [ 1825.0, 1432.5, 320.0, 134.0 ],
+					"save" : [ "#N", "vst~", "loaduniqueid", 0, "C74_AU:/AUMultibandCompressor", ";" ],
+					"saved_attribute_attributes" : 					{
+						"valueof" : 						{
+							"parameter_invisible" : 1,
+							"parameter_longname" : "vst~[2]",
+							"parameter_modmode" : 0,
+							"parameter_shortname" : "vst~[2]",
+							"parameter_type" : 3
+						}
+
+					}
+,
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 1,
+						"parameter_mappable" : 0
+					}
+,
+					"snapshot" : 					{
+						"filetype" : "C74Snapshot",
+						"version" : 2,
+						"minorversion" : 0,
+						"name" : "snapshotlist",
+						"origin" : "vst~",
+						"type" : "list",
+						"subtype" : "Undefined",
+						"embed" : 1,
+						"snapshot" : 						{
+							"pluginname" : "AUMultibandCompressor.auinfo",
+							"plugindisplayname" : "AUMultibandCompressor",
+							"pluginsavedname" : "C74_AU:/AUMultibandCompressor",
+							"pluginsaveduniqueid" : 1835232624,
+							"version" : 1,
+							"isbank" : 0,
+							"isbase64" : 1,
+							"sliderorder" : [  ],
+							"slidervisibility" : [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ],
+							"blob" : "345.hAGaoMGcv.y0AHv.DTfAGfPBJr.CM3.WsEla0YVXiQWcxUlbTQVXzE1VTglbkMGZuwFYOszUyUmXzkGbkckckI2bo8laTQWdvUFUtEVakIQXvAGaOAAo..............vD.....D7a+9O...P..8HnB....HPQuMyQ....CPTX.......AEoG......TPvvC......FHr.......vABCB......ffvp.......IDD7......fBAAO......rPPvC......LDD7......PC7L50J....3POibsB....O..........D.........DA.........R......DAHQai0FbP.fDgUmY38EDOXTXyQGHg4FYfLUau8FcnA.B.bA.j.PJ.TC.8.PQ.nD.OA.U.rO.8Gf.APP.I........HP..........7...................DvF"
+						}
+,
+						"snapshotlist" : 						{
+							"current_snapshot" : 0,
+							"entries" : [ 								{
+									"filetype" : "C74Snapshot",
+									"version" : 2,
+									"minorversion" : 0,
+									"name" : "AUMultibandCompressor",
+									"origin" : "AUMultibandCompressor.auinfo",
+									"type" : "AudioUnit",
+									"subtype" : "AudioEffect",
+									"embed" : 0,
+									"snapshot" : 									{
+										"pluginname" : "AUMultibandCompressor.auinfo",
+										"plugindisplayname" : "AUMultibandCompressor",
+										"pluginsavedname" : "C74_AU:/AUMultibandCompressor",
+										"pluginsaveduniqueid" : 1835232624,
+										"version" : 1,
+										"isbank" : 0,
+										"isbase64" : 1,
+										"sliderorder" : [  ],
+										"slidervisibility" : [ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 ],
+										"blob" : "345.hAGaoMGcv.y0AHv.DTfAGfPBJr.CM3.WsEla0YVXiQWcxUlbTQVXzE1VTglbkMGZuwFYOszUyUmXzkGbkckckI2bo8laTQWdvUFUtEVakIQXvAGaOAAo..............vD.....D7a+9O...P..8HnB....HPQuMyQ....CPTX.......AEoG......TPvvC......FHr.......vABCB......ffvp.......IDD7......fBAAO......rPPvC......LDD7......PC7L50J....3POibsB....O..........D.........DA.........R......DAHQai0FbP.fDgUmY38EDOXTXyQGHg4FYfLUau8FcnA.B.bA.j.PJ.TC.8.PQ.nD.OA.U.rO.8Gf.APP.I........HP..........7...................DvF"
+									}
+,
+									"fileref" : 									{
+										"name" : "AUMultibandCompressor",
+										"filename" : "AUMultibandCompressor.maxsnap",
+										"filepath" : "~/Documents/img-mov/git/arqueofonias/sonicTextures/data",
+										"filepos" : -1,
+										"snapshotfileid" : "38b8ca43f9fcd7b19d9adda1a86f4d77"
+									}
+
+								}
+ ]
+						}
+
+					}
+,
+					"text" : "vst~ C74_AU:/AUMultibandCompressor",
+					"varname" : "vst~[2]",
+					"viewvisibility" : 1
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"autosave" : 1,
+					"bgmode" : 0,
+					"border" : 0,
+					"clickthrough" : 0,
+					"id" : "obj-183",
+					"maxclass" : "newobj",
+					"numinlets" : 2,
+					"numoutlets" : 8,
+					"offset" : [ 0.0, 0.0 ],
+					"outlettype" : [ "signal", "signal", "", "list", "int", "", "", "" ],
+					"patching_rect" : [ 1825.0, 1169.0, 300.0, 100.0 ],
+					"save" : [ "#N", "vst~", "loaduniqueid", 0, "C74_AU:/AUSampleDelay", ";" ],
+					"saved_attribute_attributes" : 					{
+						"valueof" : 						{
+							"parameter_invisible" : 1,
+							"parameter_longname" : "vst~[1]",
+							"parameter_modmode" : 0,
+							"parameter_shortname" : "vst~[1]",
+							"parameter_type" : 3
+						}
+
+					}
+,
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 1,
+						"parameter_mappable" : 0
+					}
+,
+					"snapshot" : 					{
+						"filetype" : "C74Snapshot",
+						"version" : 2,
+						"minorversion" : 0,
+						"name" : "snapshotlist",
+						"origin" : "vst~",
+						"type" : "list",
+						"subtype" : "Undefined",
+						"embed" : 1,
+						"snapshot" : 						{
+							"pluginname" : "AUSampleDelay.auinfo",
+							"plugindisplayname" : "AUSampleDelay",
+							"pluginsavedname" : "C74_AU:/AUSampleDelay",
+							"pluginsaveduniqueid" : 1935961209,
+							"version" : 1,
+							"isbank" : 0,
+							"isbase64" : 1,
+							"sliderorder" : [  ],
+							"slidervisibility" : [ 1 ],
+							"blob" : "159.hAGaoMGcv.i0AHv.DTfAGfPBJr.CT4VXsUFWsEla0YVXiQWcxUlbTQVXzEFUzkGbkc0b0IFc4AWYWYWYxMWZu4FVU4FcoQGakQlDgAGbr8DDT...............A......QZIHFRDVclgmDyQFa4AA.HTgFmvRL4DjROY1ZvA.......DP..........z....................fb"
+						}
+,
+						"snapshotlist" : 						{
+							"current_snapshot" : 0,
+							"entries" : [ 								{
+									"filetype" : "C74Snapshot",
+									"version" : 2,
+									"minorversion" : 0,
+									"name" : "AUSampleDelay",
+									"origin" : "AUSampleDelay.auinfo",
+									"type" : "AudioUnit",
+									"subtype" : "AudioEffect",
+									"embed" : 0,
+									"snapshot" : 									{
+										"pluginname" : "AUSampleDelay.auinfo",
+										"plugindisplayname" : "AUSampleDelay",
+										"pluginsavedname" : "C74_AU:/AUSampleDelay",
+										"pluginsaveduniqueid" : 1935961209,
+										"version" : 1,
+										"isbank" : 0,
+										"isbase64" : 1,
+										"sliderorder" : [  ],
+										"slidervisibility" : [ 1 ],
+										"blob" : "159.hAGaoMGcv.i0AHv.DTfAGfPBJr.CT4VXsUFWsEla0YVXiQWcxUlbTQVXzEFUzkGbkc0b0IFc4AWYWYWYxMWZu4FVU4FcoQGakQlDgAGbr8DDT...............A......QZIHFRDVclgmDyQFa4AA.HTgFmvRL4DjROY1ZvA.......DP..........z....................fb"
+									}
+,
+									"fileref" : 									{
+										"name" : "AUSampleDelay",
+										"filename" : "AUSampleDelay.maxsnap",
+										"filepath" : "~/Documents/img-mov/git/arqueofonias/sonicTextures/data",
+										"filepos" : -1,
+										"snapshotfileid" : "6a2f365273e6b46c5678857573b441eb"
+									}
+
+								}
+ ]
+						}
+
+					}
+,
+					"text" : "vst~ C74_AU:/AUSampleDelay",
+					"varname" : "vst~[1]",
+					"viewvisibility" : 1
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"autosave" : 1,
+					"bgmode" : 0,
+					"border" : 0,
+					"clickthrough" : 0,
+					"id" : "obj-177",
+					"maxclass" : "newobj",
+					"numinlets" : 2,
+					"numoutlets" : 8,
+					"offset" : [ 0.0, 0.0 ],
+					"outlettype" : [ "signal", "signal", "", "list", "int", "", "", "" ],
+					"patching_rect" : [ 1825.0, 1313.0, 300.0, 100.0 ],
+					"save" : [ "#N", "vst~", "loaduniqueid", 0, "C74_AU:/AUMatrixReverb", ";" ],
+					"saved_attribute_attributes" : 					{
+						"valueof" : 						{
+							"parameter_invisible" : 1,
+							"parameter_longname" : "vst~",
+							"parameter_modmode" : 0,
+							"parameter_shortname" : "vst~",
+							"parameter_type" : 3
+						}
+
+					}
+,
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 1,
+						"parameter_mappable" : 0
+					}
+,
+					"snapshot" : 					{
+						"filetype" : "C74Snapshot",
+						"version" : 2,
+						"minorversion" : 0,
+						"name" : "snapshotlist",
+						"origin" : "vst~",
+						"type" : "list",
+						"subtype" : "Undefined",
+						"embed" : 1,
+						"snapshot" : 						{
+							"pluginname" : "AUMatrixReverb.auinfo",
+							"plugindisplayname" : "AUMatrixReverb",
+							"pluginsavedname" : "C74_AU:/AUMatrixReverb",
+							"pluginsaveduniqueid" : 1836213622,
+							"version" : 1,
+							"isbank" : 0,
+							"isbase64" : 1,
+							"sliderorder" : [  ],
+							"slidervisibility" : [ 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ],
+							"blob" : "328.hAGaoMGcv.y0AHv.DTfAGfPBJr.CM3.WsEla0YVXiQWcxUlbTQVXzE1UyUmXzkGbk4kbk4FYkIWKwUWXrkFc4QEc4AWYWYWYxMWZu4FUtEVakIQXvAGaOAAk..............PD.....DTkZ.....P.B0fb.....H.OwU4.....Czyd9EI....A7P2g8C...TfNCJwa....F7yItRA...vA+3BE6A...fvOUH7i....I7CP......fB+Lx8OC...rfOJyXu....L7Sm7oI...PC9vLyMC...3.QHA......O.DP.......D.....HQaxUlcP7mDgUmY3AA.c0TYjkVcsABRgwFafLC.H.vE.PB.o.PL..D.EAPS.HE.WAf6.LO.0Cf9.vO.......f.A.........vC..................P.J."
+						}
+,
+						"snapshotlist" : 						{
+							"current_snapshot" : 0,
+							"entries" : [ 								{
+									"filetype" : "C74Snapshot",
+									"version" : 2,
+									"minorversion" : 0,
+									"name" : "AUMatrixReverb",
+									"origin" : "AUMatrixReverb.auinfo",
+									"type" : "AudioUnit",
+									"subtype" : "AudioEffect",
+									"embed" : 0,
+									"snapshot" : 									{
+										"pluginname" : "AUMatrixReverb.auinfo",
+										"plugindisplayname" : "AUMatrixReverb",
+										"pluginsavedname" : "C74_AU:/AUMatrixReverb",
+										"pluginsaveduniqueid" : 1836213622,
+										"version" : 1,
+										"isbank" : 0,
+										"isbase64" : 1,
+										"sliderorder" : [  ],
+										"slidervisibility" : [ 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 ],
+										"blob" : "328.hAGaoMGcv.y0AHv.DTfAGfPBJr.CM3.WsEla0YVXiQWcxUlbTQVXzE1UyUmXzkGbk4kbk4FYkIWKwUWXrkFc4QEc4AWYWYWYxMWZu4FUtEVakIQXvAGaOAAk..............PD.....DTkZ.....P.B0fb.....H.OwU4.....Czyd9EI....A7P2g8C...TfNCJwa....F7yItRA...vA+3BE6A...fvOUH7i....I7CP......fB+Lx8OC...rfOJyXu....L7Sm7oI...PC9vLyMC...3.QHA......O.DP.......D.....HQaxUlcP7mDgUmY3AA.c0TYjkVcsABRgwFafLC.H.vE.PB.o.PL..D.EAPS.HE.WAf6.LO.0Cf9.vO.......f.A.........vC..................P.J."
+									}
+,
+									"fileref" : 									{
+										"name" : "AUMatrixReverb",
+										"filename" : "AUMatrixReverb.maxsnap",
+										"filepath" : "~/Documents/img-mov/git/arqueofonias/sonicTextures/data",
+										"filepos" : -1,
+										"snapshotfileid" : "b17461e7aa40078c81a03bfd2ab99a29"
+									}
+
+								}
+ ]
+						}
+
+					}
+,
+					"text" : "vst~ C74_AU:/AUMatrixReverb",
+					"varname" : "vst~",
+					"viewvisibility" : 1
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"fontname" : "Helvetica Neue",
+					"id" : "obj-176",
+					"maxclass" : "textbutton",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
+					"parameter_enable" : 0,
+					"patching_rect" : [ 249.0, 1062.0, 100.0, 20.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 545.0, 770.0, 119.0, 68.0 ],
+					"text" : "Pista a pista"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-175",
+					"maxclass" : "newobj",
+					"numinlets" : 2,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 1730.0, 1330.0, 55.0, 22.0 ],
+					"text" : "pak 0. 0."
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-174",
+					"maxclass" : "newobj",
+					"numinlets" : 6,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 1496.0, 1403.0, 103.0, 22.0 ],
+					"text" : "scale 0. 1. 0. 0.75"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-173",
+					"maxclass" : "newobj",
+					"numinlets" : 6,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 1349.0, 1410.0, 103.0, 22.0 ],
+					"text" : "scale 0. 1. 0. 0.75"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-172",
+					"maxclass" : "newobj",
+					"numinlets" : 3,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 1466.0, 1353.0, 53.0, 22.0 ],
+					"text" : "clip 0. 1."
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-159",
+					"maxclass" : "newobj",
+					"numinlets" : 3,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 1388.0, 1359.0, 53.0, 22.0 ],
+					"text" : "clip 0. 1."
+				}
+
+			}
+, 			{
+				"box" : 				{
 					"bgcolor" : [ 0.333333333333333, 0.290196078431373, 0.290196078431373, 0.0 ],
 					"fontname" : "Devanagari Sangam MN",
 					"fontsize" : 36.0,
@@ -48,9 +412,9 @@
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 1293.0, 39.0, 379.0, 104.0 ],
+					"patching_rect" : [ 2478.0, 123.0, 379.0, 104.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1198.0, 46.0, 590.0, 55.0 ],
+					"presentation_rect" : [ 1607.0, 276.0, 590.0, 55.0 ],
 					"text" : "Navegando el espacio sonoro",
 					"textcolor" : [ 1.0, 1.0, 1.0, 1.0 ]
 				}
@@ -67,7 +431,7 @@
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 1559.0, 1670.5, 182.0, 129.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1049.757961783439441, 610.0, 202.0, 149.0 ],
+					"presentation_rect" : [ 1459.0, 840.0, 202.0, 149.0 ],
 					"range" : [ 0.0, 1.0 ],
 					"sono" : 1
 				}
@@ -128,9 +492,9 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 1241.5, 1465.0, 300.0, 100.0 ],
+					"patching_rect" : [ 1226.0, 1547.5, 300.0, 100.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 764.0, 610.0, 270.0, 149.0 ],
+					"presentation_rect" : [ 1173.0, 840.0, 270.0, 149.0 ],
 					"style" : "chiba"
 				}
 
@@ -146,7 +510,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 383.5, 1062.0, 100.0, 20.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 11.0, 550.0, 119.0, 68.0 ],
+					"presentation_rect" : [ 420.0, 770.0, 119.0, 68.0 ],
 					"text" : "Leer pistas de audio"
 				}
 
@@ -160,9 +524,9 @@
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 1308.0, 54.0, 379.0, 55.0 ],
+					"patching_rect" : [ 2493.0, 138.0, 379.0, 55.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 129.5, 304.166670680046082, 118.0, 55.0 ],
+					"presentation_rect" : [ 539.0, 534.0, 118.0, 55.0 ],
 					"text" : "Pliego",
 					"textcolor" : [ 1.0, 1.0, 1.0, 1.0 ]
 				}
@@ -177,9 +541,9 @@
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 1293.0, 39.0, 379.0, 55.0 ],
+					"patching_rect" : [ 2478.0, 123.0, 379.0, 55.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 11.0, 304.166670680046082, 92.0, 55.0 ],
+					"presentation_rect" : [ 420.0, 534.0, 92.0, 55.0 ],
 					"text" : "MIDI",
 					"textcolor" : [ 1.0, 1.0, 1.0, 1.0 ]
 				}
@@ -194,9 +558,9 @@
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 1278.0, 24.0, 287.0, 34.0 ],
+					"patching_rect" : [ 2463.0, 108.0, 287.0, 34.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 890.0, 479.0, 148.0, 34.0 ],
+					"presentation_rect" : [ 1299.0, 709.0, 148.0, 34.0 ],
 					"text" : "Elongación",
 					"textcolor" : [ 1.0, 1.0, 1.0, 1.0 ]
 				}
@@ -212,9 +576,9 @@
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 1278.0, 24.0, 379.0, 104.0 ],
+					"patching_rect" : [ 2463.0, 108.0, 379.0, 104.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 319.0, 46.0, 670.0, 55.0 ],
+					"presentation_rect" : [ 728.0, 276.0, 670.0, 55.0 ],
 					"text" : "Extractor de caracteristicas visuales",
 					"textcolor" : [ 1.0, 1.0, 1.0, 1.0 ]
 				}
@@ -229,10 +593,10 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 1338.0, 1379.389408349990845, 228.0, 36.0 ],
+					"patching_rect" : [ 1277.0, 1452.0, 228.0, 36.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 879.0, 139.0, 173.0, 36.0 ],
-					"text" : "0.009712",
+					"presentation_rect" : [ 1288.0, 369.0, 173.0, 36.0 ],
+					"text" : "0.003956",
 					"textjustification" : 1
 				}
 
@@ -246,10 +610,10 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 1458.015367984771729, 1379.389408349990845, 241.0, 36.0 ],
+					"patching_rect" : [ 1537.0, 1452.0, 241.0, 36.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 890.0, 522.0, 169.0, 36.0 ],
-					"text" : "0.696421",
+					"presentation_rect" : [ 1299.0, 752.0, 169.0, 36.0 ],
+					"text" : "0.5757",
 					"textjustification" : 1
 				}
 
@@ -275,9 +639,9 @@
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 1263.0, 9.0, 288.0, 34.0 ],
+					"patching_rect" : [ 2448.0, 93.0, 288.0, 34.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 879.0, 92.0, 173.0, 34.0 ],
+					"presentation_rect" : [ 1288.0, 322.0, 173.0, 34.0 ],
 					"text" : "Circularidad",
 					"textcolor" : [ 1.0, 1.0, 1.0, 1.0 ]
 				}
@@ -355,8 +719,8 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 366.0, 1369.0, 206.0, 19.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 144.0, 636.0, 206.0, 19.0 ],
-					"text" : "5 files / 2265 segments / 41.09 min"
+					"presentation_rect" : [ 553.0, 866.0, 206.0, 19.0 ],
+					"text" : "1 files / 3005 segments / 16.41 min"
 				}
 
 			}
@@ -495,7 +859,7 @@
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 23.0, 1364.0, 106.0, 73.0 ],
+					"patching_rect" : [ 23.0, 1364.0, 109.0, 73.0 ],
 					"text" : "open subpatch to set analysis parameters"
 				}
 
@@ -509,9 +873,9 @@
 					"numoutlets" : 5,
 					"outlettype" : [ "signal", "signal", "", "float", "list" ],
 					"parameter_enable" : 1,
-					"patching_rect" : [ 134.0, 1751.0, 35.0, 67.0 ],
+					"patching_rect" : [ 1934.0, 1719.5, 35.0, 67.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1267.0, 615.0, 35.0, 147.0 ],
+					"presentation_rect" : [ 1676.0, 845.0, 35.0, 147.0 ],
 					"saved_attribute_attributes" : 					{
 						"valueof" : 						{
 							"parameter_longname" : "live.gain~",
@@ -554,23 +918,8 @@
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "jit_matrix" ],
-					"patching_rect" : [ 23.0, 1138.0, 105.75, 105.75 ],
+					"patching_rect" : [ 11.0, 1127.125, 105.75, 105.75 ],
 					"pic" : "icon.png"
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"fontface" : 1,
-					"fontname" : "Arial",
-					"fontsize" : 24.0,
-					"id" : "obj-99",
-					"linecount" : 2,
-					"maxclass" : "comment",
-					"numinlets" : 1,
-					"numoutlets" : 0,
-					"patching_rect" : [ 131.0, 1103.0, 435.0, 60.0 ],
-					"text" : "CataRT-MuBu Tutorial 5a: \nAnalysis and Segmentation "
 				}
 
 			}
@@ -1661,9 +2010,9 @@
 					"numoutlets" : 2,
 					"offset" : [ 0.0, 0.0 ],
 					"outlettype" : [ "", "" ],
-					"patching_rect" : [ 134.0, 1612.0, 338.256412386894226, 73.085469782352448 ],
+					"patching_rect" : [ 134.0, 1613.0, 338.256412386894226, 73.085469782352448 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 11.0, 667.0, 338.256412386894226, 73.085469782352448 ],
+					"presentation_rect" : [ 420.0, 897.0, 338.256412386894226, 73.085469782352448 ],
 					"viewvisibility" : 1
 				}
 
@@ -1764,11 +2113,11 @@
 					"bubble" : 1,
 					"bubbleside" : 3,
 					"id" : "obj-111",
-					"linecount" : 7,
+					"linecount" : 5,
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 492.0, 1725.0, 75.5, 104.0 ],
+					"patching_rect" : [ 492.0, 1725.0, 84.0, 78.0 ],
 					"text" : "move mouse on imubu, to select and play grains"
 				}
 
@@ -1799,10 +2148,9 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 366.0, 1391.0, 206.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 144.0, 635.0, 206.0, 22.0 ],
+					"presentation_rect" : [ 553.0, 865.0, 206.0, 22.0 ],
 					"setminmax" : [ 0.0, 1.0 ],
 					"setstyle" : 1,
-					"size" : 5,
 					"slidercolor" : [ 0.516304, 0.516304, 0.516304, 1.0 ],
 					"spacing" : 1
 				}
@@ -1818,7 +2166,7 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 296.0, 1367.0, 68.0, 20.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 170.0, 611.0, 68.0, 20.0 ],
+					"presentation_rect" : [ 579.0, 841.0, 68.0, 20.0 ],
 					"text" : "reprocess",
 					"textcolor" : [ 1.0, 1.0, 1.0, 1.0 ]
 				}
@@ -1834,7 +2182,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 271.0, 1367.0, 22.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 144.0, 611.0, 22.0, 22.0 ]
+					"presentation_rect" : [ 553.0, 841.0, 22.0, 22.0 ]
 				}
 
 			}
@@ -1851,7 +2199,7 @@
 					"patching_rect" : [ 143.0, 1367.0, 121.0, 22.0 ],
 					"pattrmode" : 1,
 					"presentation" : 1,
-					"presentation_rect" : [ 11.0, 634.0, 119.0, 22.0 ],
+					"presentation_rect" : [ 420.0, 864.0, 119.0, 22.0 ],
 					"varname" : "segmentation-corpus"
 				}
 
@@ -1935,7 +2283,7 @@
 					"outlettype" : [ "", "" ],
 					"patching_rect" : [ 572.0, 1194.0, 320.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 361.0, 717.542734891176224, 320.0, 22.0 ],
+					"presentation_rect" : [ 770.0, 948.0, 320.0, 22.0 ],
 					"viewvisibility" : 1
 				}
 
@@ -1959,7 +2307,7 @@
 					"outlettype" : [ "", "" ],
 					"patching_rect" : [ 572.0, 1169.0, 320.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 361.0, 692.542734891176224, 320.0, 22.0 ],
+					"presentation_rect" : [ 770.0, 923.0, 320.0, 22.0 ],
 					"viewvisibility" : 1
 				}
 
@@ -1972,7 +2320,7 @@
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "bang" ],
-					"patching_rect" : [ 78.0, 1179.0, 60.0, 22.0 ],
+					"patching_rect" : [ 33.875, 1180.0, 60.0, 22.0 ],
 					"text" : "loadbang"
 				}
 
@@ -1985,7 +2333,7 @@
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 231.0, 1773.0, 53.0, 37.0 ],
+					"patching_rect" : [ 2031.0, 1741.5, 53.0, 37.0 ],
 					"text" : "audio on"
 				}
 
@@ -2037,8 +2385,8 @@
 					"cursor_circleedgecolor" : [ 1.0, 0.0, 0.0, 1.0 ],
 					"cursor_circlefillcolor" : [ 1.0, 0.0, 0.0, 1.0 ],
 					"cursor_circlefilled" : 0,
-					"cursor_circleheight" : 0.363387733697891,
-					"cursor_circlewidth" : 3023.75,
+					"cursor_circleheight" : 2.263734340667725,
+					"cursor_circlewidth" : 30811.94140625,
 					"cursor_color" : [ 0.776471, 0.066667, 0.066667, 0.286275 ],
 					"cursor_crossheight" : -1.0,
 					"cursor_crosswidth" : -1.0,
@@ -2054,7 +2402,7 @@
 					"cursor_noringoffset" : 0,
 					"cursor_numextracursors" : 0,
 					"cursor_outputdata" : 0,
-					"cursor_position" : [ 678.10430908203125, 0.629375636577606 ],
+					"cursor_position" : [ 609.3729248046875, 0.140973225235939 ],
 					"cursor_shape" : "cross",
 					"cursor_size" : 1.0,
 					"cursor_sizeunit" : 0,
@@ -2062,11 +2410,11 @@
 					"cursor_symboledgecolor" : [ 1.0, 0.0, 0.0, 1.0 ],
 					"cursor_symbolfillcolor" : [ 1.0, 0.0, 0.0, 1.0 ],
 					"cursor_symbolfilled" : 0,
-					"cursor_symbolheight" : 0.363387733697891,
-					"cursor_symbolwidth" : 3023.75,
+					"cursor_symbolheight" : 2.263734340667725,
+					"cursor_symbolwidth" : 30811.94140625,
 					"cursor_visible" : 1,
 					"dirtypatcher" : 1,
-					"domain_bounds" : [ 542.214021125756631, 6764.496129160057535 ],
+					"domain_bounds" : [ 503.759435923301794, 6585.355151543781176 ],
 					"domainruler_bgcolor" : [ 1.0, 1.0, 1.0, 1.0 ],
 					"domainruler_bgcolordefault" : 0,
 					"domainruler_fgcolor" : [ 0.0, 0.0, 0.0, 1.0 ],
@@ -2110,7 +2458,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 585.0, 1297.0, 628.0, 521.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1198.0, 92.0, 590.0, 490.0 ],
+					"presentation_rect" : [ 1607.0, 322.0, 590.0, 490.0 ],
 					"rangeruler_bgcolor" : [ 1.0, 1.0, 1.0, 1.0 ],
 					"rangeruler_bgcolordefault" : 0,
 					"rangeruler_fgcolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
@@ -2159,7 +2507,7 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 572.0, 1148.0, 250.0, 39.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 361.0, 631.0, 250.0, 39.0 ],
+					"presentation_rect" : [ 770.0, 861.0, 250.0, 39.0 ],
 					"text" : "x/y-axis descriptor index",
 					"textcolor" : [ 1.0, 1.0, 1.0, 1.0 ]
 				}
@@ -2176,7 +2524,7 @@
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 258.0, 1281.0, 49.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 137.0, 576.0, 49.0, 22.0 ],
+					"presentation_rect" : [ 670.0, 840.0, 49.0, 22.0 ],
 					"text" : "clearall"
 				}
 
@@ -2269,9 +2617,9 @@
 					"maxclass" : "ezdac~",
 					"numinlets" : 2,
 					"numoutlets" : 0,
-					"patching_rect" : [ 183.0, 1773.0, 45.0, 45.0 ],
+					"patching_rect" : [ 1983.0, 1741.5, 45.0, 45.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1325.0, 615.75, 145.5, 145.5 ]
+					"presentation_rect" : [ 1734.0, 846.0, 145.5, 145.5 ]
 				}
 
 			}
@@ -2356,8 +2704,8 @@
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 1388.0, 1186.0, 135.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 122.0, 466.0, 133.0, 22.0 ],
-					"text" : "0.009712 0.696421"
+					"presentation_rect" : [ 531.0, 696.0, 133.0, 22.0 ],
+					"text" : "0.005274 0.7676"
 				}
 
 			}
@@ -2368,7 +2716,7 @@
 					"numinlets" : 0,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 1332.0, 1264.0, 119.0, 22.0 ],
+					"patching_rect" : [ 1559.0, 1227.0, 119.0, 22.0 ],
 					"text" : "receive CircuElonga"
 				}
 
@@ -2383,7 +2731,7 @@
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 1266.0, 1186.0, 100.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 16.0, 466.0, 100.0, 22.0 ],
+					"presentation_rect" : [ 425.0, 696.0, 100.0, 22.0 ],
 					"text" : "0. 0."
 				}
 
@@ -2410,7 +2758,7 @@
 					"parameter_enable" : 0,
 					"patching_rect" : [ 1259.0, 1219.0, 24.0, 24.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 155.16666567325592, 381.725496768951416, 66.666668653488159, 66.666668653488159 ]
+					"presentation_rect" : [ 564.0, 612.0, 66.666668653488159, 66.666668653488159 ]
 				}
 
 			}
@@ -2423,7 +2771,7 @@
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 1277.0, 1302.0, 41.0, 32.0 ]
+					"patching_rect" : [ 1277.0, 1325.5, 41.0, 32.0 ]
 				}
 
 			}
@@ -2447,7 +2795,7 @@
 					"outlettype" : [ "jit_matrix", "" ],
 					"patching_rect" : [ 934.516175985336304, 832.0, 320.0, 240.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 623.0, 480.0, 132.000003933906555, 98.666669607162476 ],
+					"presentation_rect" : [ 1032.0, 710.0, 132.000003933906555, 98.666669607162476 ],
 					"sync" : 1
 				}
 
@@ -2509,7 +2857,7 @@
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 275.0, 23.0, 150.0, 34.0 ],
+					"patching_rect" : [ 1430.0, 268.0, 150.0, 34.0 ],
 					"text" : "Hough\n"
 				}
 
@@ -2545,7 +2893,7 @@
 					"outlettype" : [ "jit_matrix", "" ],
 					"patching_rect" : [ 20.0, 305.0, 345.0, 240.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 319.0, 197.0, 387.343549800613573, 269.333341360092163 ],
+					"presentation_rect" : [ 728.0, 427.0, 387.343549800613573, 269.333341360092163 ],
 					"sync" : 1
 				}
 
@@ -2773,7 +3121,7 @@
 					"outlettype" : [ "jit_matrix", "" ],
 					"patching_rect" : [ 1721.0, 304.602155327796936, 237.607521593570709, 239.795689344406128 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 623.0, 92.0, 132.000003933906555, 98.666669607162476 ],
+					"presentation_rect" : [ 1032.0, 322.0, 132.000003933906555, 98.666669607162476 ],
 					"sync" : 1
 				}
 
@@ -2918,7 +3266,7 @@
 					"outlettype" : [ "jit_matrix", "" ],
 					"patching_rect" : [ 534.5, 836.0, 320.0, 240.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 473.0, 480.0, 141.333337545394897, 98.666669607162476 ],
+					"presentation_rect" : [ 882.0, 710.0, 141.333337545394897, 98.666669607162476 ],
 					"sync" : 1
 				}
 
@@ -3686,7 +4034,7 @@
 					"outlettype" : [ "jit_matrix", "" ],
 					"patching_rect" : [ 1486.0, 721.0, 100.0, 100.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 764.0, 91.0, 100.0, 100.0 ],
+					"presentation_rect" : [ 1173.0, 321.0, 100.0, 100.0 ],
 					"sync" : 1
 				}
 
@@ -4062,7 +4410,7 @@
 					"outlettype" : [ "jit_matrix", "" ],
 					"patching_rect" : [ 1649.0, 895.0, 100.0, 100.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 764.0, 479.0, 100.0, 100.0 ],
+					"presentation_rect" : [ 1173.0, 709.0, 100.0, 100.0 ],
 					"sync" : 1
 				}
 
@@ -4323,7 +4671,7 @@
 					"outlettype" : [ "jit_matrix", "" ],
 					"patching_rect" : [ 1064.516175985336304, 305.0, 316.0, 240.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 319.0, 480.0, 141.333337545394897, 98.666669607162476 ],
+					"presentation_rect" : [ 728.0, 710.0, 141.333337545394897, 98.666669607162476 ],
 					"sync" : 1
 				}
 
@@ -4470,7 +4818,7 @@
 					"outlettype" : [ "jit_matrix", "" ],
 					"patching_rect" : [ 727.0, 305.0, 320.0, 240.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 473.0, 92.0, 141.333337545394897, 98.666669607162476 ],
+					"presentation_rect" : [ 882.0, 322.0, 141.333337545394897, 98.666669607162476 ],
 					"sync" : 1
 				}
 
@@ -4524,7 +4872,7 @@
 					"outlettype" : [ "jit_matrix", "" ],
 					"patching_rect" : [ 1400.0, 304.0, 316.0, 241.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 717.0, 196.0, 388.000011563301086, 272.000008106231689 ],
+					"presentation_rect" : [ 1126.0, 426.0, 388.000011563301086, 272.000008106231689 ],
 					"sync" : 1
 				}
 
@@ -4601,7 +4949,7 @@
 					"outlettype" : [ "jit_matrix", "jit_matrix" ],
 					"patching_rect" : [ 11.0, 49.0, 238.0, 220.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 11.0, 47.0, 238.0, 220.0 ],
+					"presentation_rect" : [ 420.0, 277.0, 238.0, 220.0 ],
 					"viewvisibility" : 1
 				}
 
@@ -4615,7 +4963,7 @@
 					"outlettype" : [ "jit_matrix", "" ],
 					"patching_rect" : [ 372.5, 305.0, 345.0, 240.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 319.0, 92.0, 141.333337545394897, 98.666669607162476 ],
+					"presentation_rect" : [ 728.0, 322.0, 141.333337545394897, 98.666669607162476 ],
 					"sync" : 1
 				}
 
@@ -4623,15 +4971,15 @@
 , 			{
 				"box" : 				{
 					"angle" : 270.0,
-					"bgcolor" : [ 0.572549019607843, 0.043137254901961, 0.043137254901961, 1.0 ],
+					"bgcolor" : [ 0.27843137254902, 0.266666666666667, 0.266666666666667, 1.0 ],
 					"id" : "obj-179",
 					"maxclass" : "panel",
 					"mode" : 0,
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 1288.549707412719727, 24.0, 128.0, 128.0 ],
+					"patching_rect" : [ 2474.0, 108.0, 128.0, 128.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 277.0, 40.0, 875.0, 554.0 ],
+					"presentation_rect" : [ 686.0, 270.0, 875.0, 554.0 ],
 					"proportion" : 0.5
 				}
 
@@ -4639,15 +4987,15 @@
 , 			{
 				"box" : 				{
 					"angle" : 270.0,
-					"bgcolor" : [ 0.572549019607843, 0.043137254901961, 0.043137254901961, 1.0 ],
+					"bgcolor" : [ 0.27843137254902, 0.266666666666667, 0.266666666666667, 1.0 ],
 					"id" : "obj-180",
 					"maxclass" : "panel",
 					"mode" : 0,
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 1303.81688404083252, 39.267176628112793, 128.0, 128.0 ],
+					"patching_rect" : [ 2489.0, 123.0, 128.0, 128.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 3.0, 40.0, 263.725506544113159, 244.117662191390991 ],
+					"presentation_rect" : [ 412.0, 270.0, 263.725506544113159, 244.117662191390991 ],
 					"proportion" : 0.5
 				}
 
@@ -4655,15 +5003,15 @@
 , 			{
 				"box" : 				{
 					"angle" : 270.0,
-					"bgcolor" : [ 0.572549019607843, 0.043137254901961, 0.043137254901961, 1.0 ],
+					"bgcolor" : [ 0.27843137254902, 0.266666666666667, 0.266666666666667, 1.0 ],
 					"id" : "obj-181",
 					"maxclass" : "panel",
 					"mode" : 0,
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 1319.084060668945312, 53.770994424819946, 128.0, 128.0 ],
+					"patching_rect" : [ 2504.0, 138.0, 128.0, 128.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 3.0, 293.0, 264.0, 233.0 ],
+					"presentation_rect" : [ 412.0, 523.0, 264.0, 233.0 ],
 					"proportion" : 0.5
 				}
 
@@ -4671,15 +5019,15 @@
 , 			{
 				"box" : 				{
 					"angle" : 270.0,
-					"bgcolor" : [ 0.572549019607843, 0.043137254901961, 0.043137254901961, 1.0 ],
+					"bgcolor" : [ 0.27843137254902, 0.266666666666667, 0.266666666666667, 1.0 ],
 					"id" : "obj-201",
 					"maxclass" : "panel",
 					"mode" : 0,
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 1334.084060668945312, 68.770994424819946, 128.0, 128.0 ],
+					"patching_rect" : [ 2519.0, 153.0, 128.0, 128.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 170.0, 603.0, 568.0, 164.0 ],
+					"presentation_rect" : [ 579.0, 833.0, 568.0, 164.0 ],
 					"proportion" : 0.5
 				}
 
@@ -4687,15 +5035,15 @@
 , 			{
 				"box" : 				{
 					"angle" : 270.0,
-					"bgcolor" : [ 0.572549019607843, 0.043137254901961, 0.043137254901961, 1.0 ],
+					"bgcolor" : [ 0.27843137254902, 0.266666666666667, 0.266666666666667, 1.0 ],
 					"id" : "obj-202",
 					"maxclass" : "panel",
 					"mode" : 0,
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 1349.084060668945312, 83.770994424819946, 128.0, 128.0 ],
+					"patching_rect" : [ 2534.0, 168.0, 128.0, 128.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 3.0, 534.0, 264.0, 233.0 ],
+					"presentation_rect" : [ 412.0, 764.0, 264.0, 233.0 ],
 					"proportion" : 0.5
 				}
 
@@ -4703,15 +5051,15 @@
 , 			{
 				"box" : 				{
 					"angle" : 270.0,
-					"bgcolor" : [ 0.572549019607843, 0.043137254901961, 0.043137254901961, 1.0 ],
+					"bgcolor" : [ 0.27843137254902, 0.266666666666667, 0.266666666666667, 1.0 ],
 					"id" : "obj-212",
 					"maxclass" : "panel",
 					"mode" : 0,
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 1349.084060668945312, 83.770994424819946, 128.0, 128.0 ],
+					"patching_rect" : [ 2534.0, 168.0, 128.0, 128.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 751.0, 602.5, 744.0, 164.0 ],
+					"presentation_rect" : [ 1160.0, 833.0, 744.0, 164.0 ],
 					"proportion" : 0.5
 				}
 
@@ -4719,15 +5067,15 @@
 , 			{
 				"box" : 				{
 					"angle" : 270.0,
-					"bgcolor" : [ 0.572549019607843, 0.043137254901961, 0.043137254901961, 1.0 ],
+					"bgcolor" : [ 0.27843137254902, 0.266666666666667, 0.266666666666667, 1.0 ],
 					"id" : "obj-213",
 					"maxclass" : "panel",
 					"mode" : 0,
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 1364.084060668945312, 98.770994424819946, 128.0, 128.0 ],
+					"patching_rect" : [ 2549.0, 183.0, 128.0, 128.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 1157.0, 40.0, 672.0, 554.0 ],
+					"presentation_rect" : [ 1566.0, 270.0, 672.0, 554.0 ],
 					"proportion" : 0.5
 				}
 
@@ -5138,15 +5486,14 @@
 			}
 , 			{
 				"patchline" : 				{
-					"destination" : [ "obj-95", 1 ],
-					"midpoints" : [ 311.5, 1745.316412778430958, 159.5, 1745.316412778430958 ],
+					"destination" : [ "obj-183", 1 ],
 					"source" : [ "obj-143", 1 ]
 				}
 
 			}
 , 			{
 				"patchline" : 				{
-					"destination" : [ "obj-95", 0 ],
+					"destination" : [ "obj-183", 0 ],
 					"source" : [ "obj-143", 0 ]
 				}
 
@@ -5244,6 +5591,13 @@
 			}
 , 			{
 				"patchline" : 				{
+					"destination" : [ "obj-173", 0 ],
+					"source" : [ "obj-159", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
 					"destination" : [ "obj-9", 0 ],
 					"source" : [ "obj-16", 0 ]
 				}
@@ -5328,6 +5682,73 @@
 			}
 , 			{
 				"patchline" : 				{
+					"destination" : [ "obj-174", 0 ],
+					"source" : [ "obj-172", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-175", 0 ],
+					"order" : 0,
+					"source" : [ "obj-173", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-194", 1 ],
+					"order" : 1,
+					"source" : [ "obj-173", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-175", 1 ],
+					"order" : 0,
+					"source" : [ "obj-174", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-193", 1 ],
+					"order" : 1,
+					"source" : [ "obj-174", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-91", 2 ],
+					"source" : [ "obj-175", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-140", 0 ],
+					"source" : [ "obj-176", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-184", 1 ],
+					"source" : [ "obj-177", 1 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-184", 0 ],
+					"source" : [ "obj-177", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
 					"destination" : [ "obj-24", 0 ],
 					"source" : [ "obj-18", 0 ]
 				}
@@ -5335,15 +5756,43 @@
 			}
 , 			{
 				"patchline" : 				{
-					"destination" : [ "obj-193", 1 ],
-					"source" : [ "obj-192", 1 ]
+					"destination" : [ "obj-177", 1 ],
+					"source" : [ "obj-183", 1 ]
 				}
 
 			}
 , 			{
 				"patchline" : 				{
-					"destination" : [ "obj-194", 1 ],
+					"destination" : [ "obj-177", 0 ],
+					"source" : [ "obj-183", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-95", 1 ],
+					"source" : [ "obj-184", 1 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-95", 0 ],
+					"source" : [ "obj-184", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-159", 0 ],
 					"source" : [ "obj-192", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-172", 0 ],
+					"source" : [ "obj-192", 1 ]
 				}
 
 			}
@@ -5760,14 +6209,6 @@
 			}
 , 			{
 				"patchline" : 				{
-					"destination" : [ "obj-91", 2 ],
-					"order" : 2,
-					"source" : [ "obj-71", 0 ]
-				}
-
-			}
-, 			{
-				"patchline" : 				{
 					"destination" : [ "obj-70", 0 ],
 					"source" : [ "obj-72", 0 ]
 				}
@@ -5899,7 +6340,7 @@
 				"patchline" : 				{
 					"destination" : [ "obj-142", 0 ],
 					"hidden" : 1,
-					"order" : 2,
+					"order" : 0,
 					"source" : [ "obj-95", 0 ]
 				}
 
@@ -5907,7 +6348,7 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-204", 0 ],
-					"order" : 1,
+					"order" : 2,
 					"source" : [ "obj-95", 0 ]
 				}
 
@@ -5915,7 +6356,7 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-211", 0 ],
-					"order" : 0,
+					"order" : 1,
 					"source" : [ "obj-95", 0 ]
 				}
 
@@ -5931,6 +6372,9 @@
 			"obj-125::obj-113" : [ "umenu[6]", "DescrName", 0 ],
 			"obj-127::obj-113" : [ "umenu[5]", "DescrName", 0 ],
 			"obj-131::obj-113" : [ "umenu", "DescrName", 0 ],
+			"obj-177" : [ "vst~", "vst~", 0 ],
+			"obj-183" : [ "vst~[1]", "vst~[1]", 0 ],
+			"obj-184" : [ "vst~[2]", "vst~[2]", 0 ],
 			"obj-30::obj-14" : [ "toggle[2]", "toggle[2]", 0 ],
 			"obj-30::obj-25" : [ "toggle", "toggle", 0 ],
 			"obj-30::obj-32" : [ "toggle[3]", "toggle", 0 ],
@@ -6013,6 +6457,27 @@
 		}
 ,
 		"dependency_cache" : [ 			{
+				"name" : "AUMatrixReverb.maxsnap",
+				"bootpath" : "~/Documents/img-mov/git/arqueofonias/sonicTextures/data",
+				"patcherrelativepath" : "../data",
+				"type" : "mx@s",
+				"implicit" : 1
+			}
+, 			{
+				"name" : "AUMultibandCompressor.maxsnap",
+				"bootpath" : "~/Documents/img-mov/git/arqueofonias/sonicTextures/data",
+				"patcherrelativepath" : "../data",
+				"type" : "mx@s",
+				"implicit" : 1
+			}
+, 			{
+				"name" : "AUSampleDelay.maxsnap",
+				"bootpath" : "~/Documents/img-mov/git/arqueofonias/sonicTextures/data",
+				"patcherrelativepath" : "../data",
+				"type" : "mx@s",
+				"implicit" : 1
+			}
+, 			{
 				"name" : "camu.analysis.maxpat",
 				"bootpath" : "~/Documents/Max 8/Packages/catart-mubu/patchers/lib",
 				"patcherrelativepath" : "../../../../../Max 8/Packages/catart-mubu/patchers/lib",

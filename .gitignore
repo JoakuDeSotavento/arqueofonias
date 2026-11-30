@@ -5,3 +5,11 @@ Ronald Sounds/Icaros Ronald v1.0.wav
 Ronald Sounds/Icaros Ronald1.wav
 Ronald Sounds/selva ambiental.WAV
 *.wav
+*.mp3
+*.rpp-bak
+*.reapeaks
+*.reapindex
+/sonicTextures
+/Mayo Calvo
+/sonicTextures
+.DS_Store
